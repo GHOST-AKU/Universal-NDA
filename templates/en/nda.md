@@ -1,34 +1,378 @@
-# Non-Disclosure Agreement — draft
-Version 0.1.0
+# Universal Non-Disclosure Agreement
+v0.2.0-draft
 
-Parties: [legal names, addresses, authorized representatives and notice emails].
-Effective date: [date].
-Mode: [A discloses to B / B discloses to A / mutual].
-Permitted purpose: [specific purpose].
-Disclosure period: [3 years, or agreed period].
-Survival: [5 years after expiration or termination].
-Governing law: [specific jurisdiction].
-Dispute forum: [competent courts OR arbitration institution, rules, seat, language, number of arbitrators and law of arbitration agreement].
-Controlling language: [language].
+## Part I — Agreement particulars
 
-1. **Confidential information.** Nonpublic information disclosed by a party acting as discloser in the selected mode, marked confidential or reasonably understood as confidential, in any medium, including business plans, source code, models, algorithms, designs, credentials, negotiations and derived records.
-2. **Exceptions.** Information demonstrably public without breach, previously lawfully held without restriction, lawfully obtained from an authorized third party, independently developed without use of confidential information, or released with written permission is excluded.
-3. **Obligations.** Use only for the permitted purpose; protect with reasonable care and at least the care applied to comparable own information; disclose only to necessary authorized representatives bound by appropriate confidentiality duties. Be responsible for their breaches to the extent permitted by law. Promptly notify the discloser of unauthorized access or disclosure and reasonably mitigate harm.
-4. **Protected disclosures.** Nothing restricts lawful reporting, protected whistleblowing, cooperation with authorities, seeking legal advice, protected expression or statutory labor rights. No prior consent or notice is required for protected activity. For other legally compelled disclosures, give notice where lawful and practicable and limit disclosure to what is required.
-5. **Data protection.** Comply with applicable privacy, security and transfer laws. Execute any required separate processing or transfer agreement; this NDA is not itself a transfer mechanism.
-6. **Ownership.** No intellectual property transfer or license except limited use for the purpose. Independent development and lawful competition remain permitted. Ownership of new work is governed separately.
-7. **Return or destruction.** Within [30] days of request, completion or termination, cease unauthorized use and return or securely destroy information; confirm on reasonable request. Legally required records and routine inaccessible backups may be retained as necessary, subject to confidentiality and no other use.
-8. **Duration.** Ordinary confidentiality survives for the specified period. Trade secrets remain protected while qualifying under applicable law. Data retention remains subject to law.
-9. **No transaction or warranty.** No duty to disclose or conclude a transaction; information is provided without warranty to the extent lawful. No exclusion of fraud or non-excludable liability.
-10. **Remedies.** Available lawful damages and interim or final relief may be sought subject to applicable legal requirements. No automatic penalty.
-11. **Rights.** No noncompete, nonsolicitation, exclusivity or waiver of statutory rights. Delay is not necessarily waiver.
-12. **Law and disputes.** Apply the selected law and forum, subject to mandatory law and non-arbitrable matters. Lawful interim relief remains available. If arbitration is selected, disputes concerning existence, validity, interpretation, performance or termination shall be finally resolved under the specified rules.
-13. **Notices.** Use designated addresses; formal service remains governed by law.
-14. **Severability and entire agreement.** Invalid provisions do not invalidate the remainder to the extent lawful. This agreement and expressly adopted modules constitute the entire confidentiality agreement; amendments require valid written agreement.
-15. **Execution.** Counterparts and electronic signatures are permitted where lawful. Required consideration, deed, witnessing and other formalities must be satisfied. Mandatory law prevails; the designated language controls where lawful.
+Agreement number: [number]
+Effective Date: [YYYY-MM-DD]
 
-Adopted modules and special terms: [list and attach].
+### Party A
+- Legal name:
+- Jurisdiction of registration or residence:
+- Registration number or identification information (if applicable):
+- Correspondence address:
+- Email:
+- Authorized representative (if applicable):
 
-Party A signature / name / title / date: __________________
+### Party B
+- Legal name:
+- Jurisdiction of registration or residence:
+- Registration number or identification information (if applicable):
+- Correspondence address:
+- Email:
+- Authorized representative (if applicable):
 
-Party B signature / name / title / date: __________________
+Agreement type (select one):
+- [ ] Unilateral: Party A discloses to Party B
+- [ ] Unilateral: Party B discloses to Party A
+- [ ] Mutual: both parties disclose to each other
+
+Permitted Purpose: [specific collaboration, project or disclosure purpose]
+
+Agreement term: [default 3 years]
+
+Survival of confidentiality obligations: [default 5 years after termination or expiration]
+
+Governing law: [country, territory and state or province]
+
+Dispute resolution: [court litigation or arbitration]
+
+Controlling language: [language]
+
+## Part II — General terms
+
+### Article 1 — Definitions
+
+1. Disclosing Party means a party providing Confidential Information under this Agreement and the selected agreement type.
+2. Receiving Party means a party receiving, accessing or otherwise obtaining Confidential Information under this Agreement.
+3. Representatives include authorized employees, officers, directors, contractors, professional advisers and other persons lawfully permitted to access Confidential Information.
+4. Applicable Law includes laws, regulations, regulatory requirements and legally binding orders applicable to the relevant parties, information, conduct and transactions.
+
+### Article 2 — Scope of Confidential Information
+
+Confidential Information means nonpublic information disclosed by the Disclosing Party or its authorized Representatives in written, oral, electronic, visual, physical or other form, expressly marked confidential or reasonably understood as confidential given its nature and the circumstances of disclosure.
+
+Confidential Information includes, without limitation:
+
+1. Business plans, operating strategies, financial materials and investment information;
+2. Technical solutions, research results, drawings and manufacturing processes;
+3. Software source code, object code, algorithms, communication protocols and system architecture;
+4. AI models, model weights, training data, prompts and evaluation results;
+5. Customer, supplier and business partner information;
+6. Unpublished literary, artistic, audiovisual and other creative works;
+7. Product prototypes, test versions, development plans and security vulnerabilities;
+8. Account credentials, keys and other authentication information;
+9. The existence, content, progress and results of negotiations between the parties;
+10. Copies, summaries, analyses, records and derivative materials based on the foregoing.
+
+Information is not automatically excluded from confidentiality merely because it is not marked confidential.
+
+### Article 3 — Exceptions
+
+Information is exempt from confidentiality obligations where the Receiving Party can establish by reasonable evidence that it:
+
+1. Was lawfully public at disclosure;
+2. Entered the public domain without breach by the Receiving Party or its Representatives;
+3. Was lawfully held before disclosure without confidentiality obligations;
+4. Was lawfully obtained from a third party entitled to disclose it;
+5. Was independently developed or obtained without use of the Disclosing Party's Confidential Information;
+6. Was authorized for public disclosure in writing by the Disclosing Party; or
+7. May lawfully be disclosed, used or obtained as a matter of legal right.
+
+Public availability of individual elements does not necessarily make a nonpublic combination, structure or technical solution public.
+
+### Article 4 — Confidentiality obligations
+
+The Receiving Party shall:
+
+1. Use Confidential Information solely for the Permitted Purpose;
+2. Not disclose it to unauthorized third parties without prior written consent;
+3. Apply safeguards no less protective than those used for its own comparable important information and in all cases reasonable security measures;
+4. Restrict access to persons with a genuine need to know;
+5. Ensure authorized Representatives are subject to appropriate confidentiality obligations;
+6. Be responsible for breaches by its authorized Representatives to the extent permitted by Applicable Law;
+7. Notify the Disclosing Party without undue delay upon discovering unauthorized access, use, copying, disclosure or loss and take reasonable remedial measures.
+
+### Article 5 — Prohibited unauthorized uses
+
+Unless authorized in writing by the Disclosing Party or otherwise provided by Applicable Law, the Receiving Party shall not:
+
+1. Use Confidential Information for commercial or noncommercial activities outside the Permitted Purpose;
+2. Sell, rent, transfer, publish or license it to third parties;
+3. Use it to seek intellectual property rights properly belonging to the Disclosing Party;
+4. Remove or alter accompanying rights notices, security markings or source information;
+5. Use it to carry out unlawful activities.
+
+This Article shall not restrict lawful competition, independent development or other legal rights.
+
+### Article 6 — Compelled disclosure and protected activities
+
+Where disclosure is required by law, court order or lawful regulatory demand, the Receiving Party shall, where legally permitted and without obstructing the relevant proceedings:
+
+1. Promptly notify the Disclosing Party;
+2. Limit disclosure to what is legally required;
+3. Reasonably assist in seeking confidential treatment or other protective measures.
+
+Nothing in this Agreement shall prohibit, restrict or penalize lawful:
+
+- Reporting of suspected unlawful conduct or other wrongdoing;
+- Provision of information to courts, regulators or other competent authorities;
+- Seeking legal advice or exercising legal rights;
+- Protected journalism, public-interest disclosures and expression;
+- Exercise of labor rights, collective bargaining or discussion of working conditions.
+
+Protected activities do not require prior consent or notice to the Disclosing Party.
+
+### Article 7 — Personal information and cross-border data
+
+Both parties shall comply with applicable personal information, privacy, cybersecurity, data security and cross-border transfer laws.
+
+Where personal information is involved, each party shall, according to its legal role:
+
+1. Have a lawful basis for processing;
+2. Limit processing to what is necessary;
+3. Implement appropriate technical and organizational safeguards;
+4. Comply with applicable retention and deletion requirements;
+5. Fulfill applicable data breach notification obligations;
+6. Complete legally required assessments, authorizations or other compliance procedures before cross-border transfers.
+
+This Agreement is not a standalone data processing agreement (DPA) and does not itself establish a lawful basis for cross-border personal information transfers. Where additional agreements or safeguards are required, the parties shall implement them separately.
+
+### Article 8 — Intellectual property
+
+Confidential Information and associated intellectual property remain with their respective rights holders.
+
+Except for limited use necessary for the Permitted Purpose, this Agreement does not grant any express or implied assignment, license, waiver or authorization of intellectual property rights.
+
+Ownership of newly created intellectual property shall be determined by separate agreement or Applicable Law.
+
+### Article 9 — Return and destruction
+
+Upon reasonable written request, completion of the Permitted Purpose or termination, the Receiving Party shall within [30] days:
+
+1. Cease use not subject to continuing authorization;
+2. Return or securely destroy Confidential Information and copies;
+3. Confirm completion in writing upon reasonable request.
+
+Legally required records, litigation preservation materials and routine system backups may be retained as necessary, but shall not be used for other purposes and remain subject to applicable confidentiality obligations.
+
+### Article 10 — Term
+
+This Agreement continues from the Effective Date until the agreed expiration date or lawful earlier termination.
+
+Ordinary confidentiality obligations survive termination or expiration for the specified survival period.
+
+Information legally qualifying as a trade secret remains protected while it continues to satisfy the applicable legal conditions for trade secret protection.
+
+Retention and processing of personal information remain subject to applicable data protection laws and are not extended indefinitely by this Agreement.
+
+### Article 11 — Information warranties and cooperation
+
+Unless otherwise agreed in writing or provided by Applicable Law:
+
+1. The Disclosing Party makes no warranty as to completeness, accuracy or fitness for a particular purpose;
+2. Neither party is obliged to disclose information;
+3. Neither party is obliged to conclude a transaction, investment, employment or collaboration;
+4. No partnership, agency, employment or joint venture is created.
+
+This Article does not exclude fraud, intentional misconduct or liability that cannot lawfully be excluded.
+
+### Article 12 — Breach and remedies
+
+A breaching party shall bear legal responsibility for its breach to the extent permitted by Applicable Law.
+
+The nonbreaching party may lawfully seek:
+
+1. Cessation of infringement or unauthorized use;
+2. Return, deletion or destruction of relevant information;
+3. Compensation for legally recoverable losses;
+4. Injunctions, interim measures or preservation of assets or evidence;
+5. Other legally available remedies.
+
+All remedies remain subject to applicable legal conditions and determination by the competent authority.
+
+Unless separately and validly agreed, this Agreement imposes no automatic punitive contractual penalty.
+
+### Article 13 — Reservation of rights
+
+This Agreement does not constitute:
+
+1. A noncompetition agreement;
+2. A nonsolicitation agreement;
+3. An exclusive cooperation agreement;
+4. A prohibition on lawful criticism or reviews;
+5. A waiver of statutory, labor or consumer rights.
+
+Failure to exercise a right immediately does not automatically waive that right.
+
+### Article 14 — Governing law
+
+Formation, validity, interpretation, performance and liability for breach are governed by the law designated in Part I.
+
+Choice of law does not exclude mandatory laws that must apply, including labor, consumer, personal information protection and public policy requirements.
+
+Absent an effective choice, the competent dispute resolution body shall determine governing law under applicable conflict-of-laws rules.
+
+### Article 15 — Dispute resolution
+
+Select one of the following mechanisms:
+
+**Option A — Court litigation**
+
+Disputes arising out of or relating to this Agreement shall be resolved by [jurisdiction and competent courts], without prejudice to lawful applications for interim protection before other competent courts.
+
+**Option B — International arbitration**
+
+Any dispute arising out of or relating to this Agreement, including its existence, validity, interpretation, performance, breach or termination, shall be submitted to [full name of arbitration institution] for final resolution under its applicable arbitration rules.
+
+- Seat of arbitration:
+- Language:
+- Number of arbitrators: [one or three]
+- Law governing the arbitration agreement:
+
+Lawful applications for interim protection do not automatically waive the arbitration agreement.
+
+This Article does not restrict non-arbitrable disputes or statutory remedies that cannot be excluded.
+
+### Article 16 — Notices
+
+Notices shall be sent to designated email addresses, correspondence addresses or other methods confirmed in writing.
+
+Delivery and effectiveness are determined by Applicable Law, actual delivery and valid agreement between the parties.
+
+This Article does not replace formal service required in judicial proceedings.
+
+### Article 17 — Severability
+
+If any provision is invalid, unlawful or unenforceable, the remaining provisions remain effective to the extent permitted by Applicable Law.
+
+The parties may agree on a lawful replacement that approximates the original purpose as closely as possible.
+
+### Article 18 — Entire agreement and amendments
+
+This Agreement and expressly adopted attachments constitute the entire agreement on the confidentiality matters covered.
+
+Amendments, supplements and waivers shall be made in a mutually accepted, legally effective written form.
+
+### Article 19 — Language
+
+This Agreement may be executed in one or more languages.
+
+In case of conflicting interpretations, the controlling language designated in Part I prevails unless mandatory law requires otherwise.
+
+### Article 20 — Electronic execution
+
+To the extent permitted by Applicable Law, this Agreement may be executed by electronic, digital, handwritten or other legally effective signature.
+
+The parties may execute counterparts, all validly executed counterparts together constituting one agreement.
+
+The parties shall satisfy legally required witnessing, notarization, authentication, signature forms or other execution formalities.
+
+## Part III — Optional modules
+
+Effective only when expressly selected and agreed; legally required notices must be provided regardless of selection.
+
+### A. AI use restrictions
+
+- [ ] Adopt this module
+
+Without prior written authorization from the Disclosing Party, the Receiving Party shall not:
+1. Submit Confidential Information to unauthorized third-party AI services;
+2. Use it for model training, fine-tuning, distillation or evaluation;
+3. Incorporate it into unauthorized vector databases, knowledge bases or retrieval-augmented generation systems;
+4. Permit third-party AI providers to use it for their own product improvement or model training.
+
+### B. Reverse engineering
+
+- [ ] Adopt this module
+
+To the extent permitted by applicable law, the Receiving Party shall not, without written authorization, decompile, disassemble, extract models from, or otherwise reverse engineer software, models, samples or prototypes supplied as Confidential Information.
+
+This clause does not restrict interoperability, security research or other rights that cannot lawfully be excluded by contract.
+
+### C. Specific security requirements
+
+- [ ] Adopt this module
+
+The parties agree to implement the selected safeguards:
+- [ ] Encryption in transit and at rest
+- [ ] Multi-factor authentication
+- [ ] Least-privilege access controls
+- [ ] Access logs and audit records
+- [ ] No personal cloud storage
+- [ ] Storage location restrictions: [regions]
+- [ ] Security incident notification deadline: [hours]
+- [ ] Other: [requirements]
+
+### D. Prior disclosures
+
+- [ ] Adopt this module
+
+The confidentiality obligations also apply to relevant nonpublic information lawfully disclosed for the Permitted Purpose from [date] until the Effective Date.
+
+This clause does not automatically render previously lawful completed acts breaches of this Agreement.
+
+### E. Agreed damages
+
+- [ ] Adopt this module
+
+Based on a reasonable estimate of potential loss, the parties agree to the following damages amount or calculation:
+
+[amount, currency and calculation basis]
+
+This provision applies only to the extent permitted by applicable law, shall not result in prohibited penalties or double recovery, and remains subject to lawful review or adjustment by the competent authority.
+
+### F. US trade secret whistleblower immunity notice
+
+- [ ] Adopt this module
+
+Under 18 U.S.C. §1833(b), an individual shall not be held criminally or civilly liable under federal or state trade secret law for disclosure of a trade secret made in confidence to a federal, state or local government official, directly or indirectly, or to an attorney, solely for reporting or investigating a suspected violation of law; or in a complaint or other document filed in a lawsuit or other proceeding, if filed under seal.
+
+An individual suing for retaliation for reporting a suspected violation of law may disclose the trade secret to their attorney and use it in the proceeding if any document containing it is filed under seal and the individual does not disclose it except pursuant to court order.
+
+This provision does not authorize otherwise unlawful acquisition of trade secrets.
+
+### G. Export controls and restricted technology
+
+- [ ] Adopt this module
+
+The parties shall comply with applicable export controls, technology transfer restrictions, economic sanctions and licensing requirements.
+
+This Agreement does not constitute any administrative license or regulatory approval required for cross-border transfer of restricted technology, software, data or equipment.
+
+## Part IV — Special terms
+
+[Supplementary terms for specific jurisdictions, industries or projects]
+
+Subject to mandatory law, expressly agreed special terms prevail over conflicting general terms.
+
+## Part V — Execution
+
+Both parties confirm that they have read and understood this Agreement, have legal capacity and authority to execute it, and agree to its obligations.
+
+### Party A
+
+Signature or legally effective seal:
+
+Authorized representative:
+
+Title:
+
+Date:
+
+Place of execution:
+
+### Party B
+
+Signature or legally effective seal:
+
+Authorized representative:
+
+Title:
+
+Date:
+
+Place of execution:
+
+---
+END OF AGREEMENT
