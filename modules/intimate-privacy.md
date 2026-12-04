@@ -29,7 +29,21 @@ No public posting, third-party sharing, monetization, face recognition, AI train
 
 **H.7 Non-retaliation and remedies.** Neither party may threaten exposure, demand money or continued contact, pressure a person to participate, or retaliate for refusing or withdrawing consent, ending a relationship, reporting misconduct or exercising protected rights. No automatic penalty, punitive payment or agreed-damages module applies to protected activities, refusal or withdrawal of consent, or ending contact. Lawful remedies for unauthorized disclosure may be sought under Article 12, but this Agreement does not limit statutory remedies, access to courts, emergency assistance or lawful reporting.
 
-**H.8 Duration and priority.** The confidentiality survival period in Part I applies, without extending any media-retention permission; statutory privacy and image rights remain unaffected. This module overrides conflicting general terms and other modules, subject to mandatory law. No special term may diminish the safeguards in H.3–H.7. If a provision cannot lawfully be enforced, the remaining lawful privacy safeguards continue under Article 17. Local legal review is required; this is not a consent form, liability waiver, or guarantee of enforceability.
+**H.8 Duration and priority.** The confidentiality survival period in Part I applies, without extending any media-retention permission; statutory privacy and image rights remain unaffected. This module overrides conflicting general terms and other modules, subject to mandatory law. No special term may diminish the safeguards in H.3–H.7 and H.9–H.15. If a provision cannot lawfully be enforced, the remaining lawful privacy safeguards continue under Article 17. Local legal review is required; this is not a consent form, liability waiver, or guarantee of enforceability.
+
+**H.9 Pseudonyms and identity separation.** Respect each participant's chosen name, pronouns and agreed context for private titles. Do not deliberately link a private alias, community profile, membership or attendance to a legal name, workplace, family, social account or other identifying information without specific authorization, subject to H.6 and H.15. Do not use private titles or reveal relationship dynamics outside their agreed context. Accidental encounters do not authorize disclosure; follow the affected person's preferences where practicable.
+
+**H.10 Context-specific confidentiality.** Agree separately on whether attendance, relationships or non-identifying descriptions may be acknowledged in public or in other communities. A public profile, presence at a gathering or disclosure to one recipient is not blanket permission to identify a person elsewhere. Nothing prevents lawful discussion of one's own experience or protected disclosures under H.6.
+
+**H.11 Group interactions and observers.** Permission from one participant does not bind or authorize disclosure about others. Each adult participant, invited observer, photographer and other person given access must independently agree to applicable privacy terms before receiving protected information. Joining, watching or being present is not consent to participate or be recorded. Every identifiable person, including background subjects, must separately authorize recording and distribution under H.4. Departing participants may revoke their permissions under H.4–H.5. No participant is obliged to recruit or obtain signatures from others before exercising H.6 rights.
+
+**H.12 Organizers and venue operators.** This clause binds an organizer, photographer, venue operator or other service provider only if they expressly adopt it in writing; participants cannot impose duties on non-signatories. An adopting organizer shall disclose what attendance, ticketing, identity verification, access or security records are collected, why, who can access them, and retention periods; collect only necessary information; limit access; disclose any venue recording zones and devices in advance; provide a confidential reporting contact and an alternative where the contact is implicated; and protect incident reports against retaliation and unnecessary circulation. No recording of private activities by default; any necessary lawful security recording must be separately disclosed, minimized and restricted. The organizer may not condition help or reporting on signing an NDA. No rule prevents lawful contact with external authorities or support. Any processing by external providers must be addressed separately where legally required.
+
+**H.13 Digital privacy.** H.4–H.6 apply equally to screenshots, screen recordings, copied messages, exports, notifications, backups, shared devices, group chats, virtual meetings and online profiles. Do not expose identifying metadata, location, usernames, background details or identifiable third parties when sharing authorized materials. No unapproved upload, forwarding, account access, tracking or attempts to identify another participant from private material. Use reasonable safeguards; do not demand passwords, access to another person's device or proof of deletion by inspecting private accounts. Lawful evidence preservation and support remain protected.
+
+**H.14 Ending contact and ongoing arrangements.** Either person may end contact or a role relationship at any time without penalty. Review and revoke access to shared albums, folders, accounts or other permissions under their control; apply H.5 to material for which authorization ends. No obligation to meet, explain, negotiate further or remain available. Do not use confidentiality, stored material or a purported debt to demand renewed contact. Confidentiality survives only as provided in H.8 and applicable law.
+
+**H.15 Emergency and safety disclosures.** Nothing restricts lawful emergency calls, safety check-ins, disclosure of location or necessary information to trusted contacts, responders, medical personnel or authorities, or obtaining support. Disclose only what is reasonably necessary where practicable without delaying assistance. No advance permission or notification is required. Any optional emergency contact arrangement is revocable and is not a guarantee of safety. A participant may leave or seek help without using a prescribed signal or following a private dispute process.
 
 ## 简体中文
 
@@ -58,7 +72,21 @@ No public posting, third-party sharing, monetization, face recognition, AI train
 
 **H.7 禁止报复及救济。** 任何一方不得以曝光相威胁、索取财物或要求继续交往，不得施压要求参与活动，不得因拒绝或撤回同意、终止关系、举报不当行为或行使受保护权利而实施报复。任何自动处罚、惩罚性付款或约定赔偿模块均不得适用于受保护行为、拒绝或撤回同意及终止交往。对未经授权的披露可依第十二条寻求合法救济，但不得限制法定救济、诉诸法院、紧急援助或合法举报。
 
-**H.8 期限与优先效力。** 第一部分约定的保密存续期适用，但不得据此延长影像保存许可；法定隐私及影像权利不受影响。在强制性法律允许的范围内，本模块优先于与其冲突的通用条款及其他模块。特别约定不得削弱 H.3 至 H.7 的保障。个别条款依法不可执行时，其余合法隐私保障依第十七条继续有效。本模块须接受当地法律审查，不是亲密行为同意书、免责书或可执行性保证。
+**H.8 期限与优先效力。** 第一部分约定的保密存续期适用，但不得据此延长影像保存许可；法定隐私及影像权利不受影响。在强制性法律允许的范围内，本模块优先于与其冲突的通用条款及其他模块。特别约定不得削弱 H.3 至 H.7 及 H.9 至 H.15 的保障。个别条款依法不可执行时，其余合法隐私保障依第十七条继续有效。本模块须接受当地法律审查，不是亲密行为同意书、免责书或可执行性保证。
+
+**H.9 圈名与身份隔离。** 尊重各参与者选择的圈名、代词及约定使用私人称谓的情境。未经具体授权，不得故意将圈名、社群账号、成员身份或出席记录与真实姓名、工作单位、家庭、社交账号或其他可识别信息关联，但 H.6、H.15 另有规定的除外。不得在约定情境之外使用私人称谓或披露角色关系。偶然相遇不构成披露授权；在可行范围内尊重相关人员的意愿。
+
+**H.10 情境化保密。** 双方应另行确认是否可以在公开场合或其他社群提及出席情况、关系或不识别个人身份的活动描述。公开账号、参加聚会或向某一接收人披露信息，不构成在其他情境识别个人身份的概括授权。本条不限制依法讲述自身经历及 H.6 规定的受保护披露。
+
+**H.11 多人活动与旁观者。** 一名参与者的许可不约束其他人员，亦不授权披露他人信息。每名成年参与者、受邀旁观者、摄影人员及其他获准接触信息的人员，应在取得受保护信息前独立确认适用的保密约定。加入、旁观或在场不等于同意参与或被拍摄。包括背景中可识别人员在内的每名相关人员，均须按照 H.4 单独授权拍摄及传播。离场人员可依据 H.4、H.5 撤回许可。任何人行使 H.6 权利前均无义务邀请他人或取得其他人签名。
+
+**H.12 组织者与场地运营者。** 本条仅约束明确书面采用本条的组织者、摄影人员、场地运营者或其他服务提供者；参与者不得为未签署者设定义务。采用本条的组织者应说明收集的出席、票务、身份核验、门禁及安全记录、处理目的、访问权限和保存期限；仅收集必要资料；限制访问；事先说明场地录制区域及设备；设置保密投诉渠道及负责人涉事时的替代渠道；保护事件报告，防止报复及不必要传播。私人活动默认不得录制；必要且合法的安全监控应另行告知、尽量减少采集并限制访问。不得将签署 NDA 作为获得帮助或举报的条件。任何规则不得阻碍依法联系外部机关或援助渠道。外部服务商的数据处理依法需要另行约定的，应另行处理。
+
+**H.13 数字隐私。** H.4 至 H.6 同样适用于截图、录屏、复制消息、导出记录、通知、备份、共享设备、群聊、虚拟会议及网络账号。分享已获授权的资料时，不得超出权限暴露可识别身份的元数据、位置、用户名、背景细节或第三方身份。禁止未经批准上传、转发、访问账号、跟踪或利用私人资料识别其他参与者。应采取合理安全措施；不得索取密码、要求访问他人设备或以检查私人账号的方式要求证明删除。合法证据保存及求助不受限制。
+
+**H.14 关系终止与持续性安排。** 任何人均可随时终止交往或角色关系，不受处罚。应检查并撤销控制范围内的共享相册、文件夹、账号及其他访问权限；授权终止的资料按 H.5 处理。任何一方均无义务见面、解释、继续协商或保持联系。不得利用保密义务、留存资料或所谓债务要求恢复交往。保密义务仅依 H.8 及适用法律存续。
+
+**H.15 紧急与安全披露。** 本协议不得限制依法呼叫紧急救援、进行安全确认、向可信联系人、救援人员、医务人员或主管机关披露位置及必要信息，或寻求援助。在不延误救助的前提下，应尽可能将披露限于合理必要范围。无需事先许可或通知。可选的紧急联系人安排可撤回，且不构成安全保证。参与者无需使用约定信号或遵循私人争议程序，即可离开或求助。
 
 ## Implementation notes (not contractual terms) / 使用说明（非合同正文）
 
@@ -66,3 +94,10 @@ No public posting, third-party sharing, monetization, face recognition, AI train
 - Check local rules on capacity, public policy, protected disclosures, recording, intimate image abuse, data protection, damages, evidence and execution. Mandatory law prevails.
 - United States research starting points: [Speak Out Act, 42 USC chapter 201](https://uscode.house.gov/); [FTC TAKE IT DOWN Act statute and guidance](https://www.ftc.gov/legal-library/browse/statutes/tools-address-known-exploitation-immobilizing-technological-deepfakes-websites-networks-act-take-it). These do not certify enforceability of the module.
 - 建议采用双向保护、影像权限单独确认、身份数据最小化与较短保存期限；勿向公开仓库提交真实身份或私密资料。各地强制性法律优先，需另行核验。
+
+## Companion forms and research / 配套表单与研究
+
+- [Privacy planning sheet](../forms/intimate-privacy-planning.md)
+- [Separate media permissions](../forms/intimate-media-permission.md)
+- [Organizer adoption record](../forms/intimate-organizer-adoption.md)
+- [Research notes](../docs/intimate-privacy-research.md)
