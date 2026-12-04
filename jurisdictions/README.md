@@ -15,3 +15,15 @@ All entries: UNREVIEWED. These are research starting points, not verified legal 
 | Australia | State and federal law, privacy, electronic transactions |
 
 Before release: cite current official sources, record verification date, scope and reviewer, check mandatory rules, signing formalities, remedies and cross-border enforcement. No jurisdiction is certified by this project.
+
+## Individual research checklists
+
+- [United States](US/README.md)
+- [England and Wales](UK/README.md)
+- [European Union](EU/README.md)
+- [Mainland China](CN/README.md)
+- [Hong Kong](HK/README.md)
+- [Singapore](SG/README.md)
+- [Japan](JP/README.md)
+- [Canada](CA/README.md)
+- [Australia](AU/README.md)
