@@ -2,20 +2,20 @@
 
 **Confidentiality without borders.**
 
-![Status](https://img.shields.io/badge/status-draft-orange) ![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Status](https://img.shields.io/badge/status-draft-orange) ![Version](https://img.shields.io/badge/version-0.2.0-blue)
 
 Modular, multilingual non-disclosure agreement templates for cross-border collaboration.
 
 > Draft only. Not legal advice or certified compliance. Local legal review is required.
 
-## Getting started
+## Full master agreements
 
-- [English master template](templates/en/nda.md)
-- [简体中文母版](templates/zh-Hans/nda.md)
-- [Optional modules](modules/README.md)
+- [English — 20 articles and 7 modules](templates/en/nda.md)
+- [简体中文 — 完整20条及7项扩展条款](templates/zh-Hans/nda.md)
+- [Standalone bilingual modules](modules/README.md)
 - [Jurisdiction review checklist](jurisdictions/README.md)
 
-Select unilateral or mutual disclosure, identify parties and purpose, choose governing law and dispute resolution, and attach relevant modules before obtaining legal review.
+Select one disclosure mode and dispute mechanism, complete all fields, select applicable modules, and obtain local legal review. Remove unselected alternatives before signing. Mandatory notices, consideration or deed formalities and other legal requirements must be addressed independently. Language translations do not determine governing law.
 
 ## Roadmap
 
