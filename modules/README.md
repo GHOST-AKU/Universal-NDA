@@ -9,3 +9,4 @@ Each bilingual module corresponds to Part III of both master templates. Adopt ex
 - [E. Agreed damages / 约定损害赔偿](agreed-damages.md)
 - [F. US trade secret whistleblower immunity notice / 美国商业秘密举报豁免通知](us-dtsa-immunity.md)
 - [G. Export controls and restricted technology / 出口管制与受限制技术](export-controls.md)
+- [H. Intimate privacy and personal interactions / 亲密活动隐私与保密](intimate-privacy.md)
