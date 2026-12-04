@@ -340,6 +340,33 @@ The parties shall comply with applicable export controls, technology transfer re
 
 This Agreement does not constitute any administrative license or regulatory approval required for cross-border transfer of restricted technology, software, data or equipment.
 
+### H. Intimate privacy and personal interactions
+
+- [ ] Adopt this module
+
+**H.1 Scope and mutuality.** This module applies only to lawful, voluntary private interactions between adults with legal capacity, including dates, intimate relationships, consensual BDSM activities and private media exchanges. For this module only, each party is both a Disclosing Party and a Receiving Party regardless of the disclosure mode selected in Part I. No person who has not agreed to this module is bound by it.
+
+**H.2 Protected information.** Subject to Articles 3 and 6 and the safeguards below, protect nonpublic information concerning the other party's identity, contact information, address, occupation, sexual orientation, intimate preferences, health information, private communications, the existence and details of private meetings, and identifying images, audio, video, metadata and other private records. Do not unnecessarily collect identification documents, medical information or precise location data. A party remains free to discuss their own experiences as provided in H.6.
+
+**H.3 Consent and personal autonomy.** Signing this Agreement does not constitute consent to any intimate activity, physical contact, recording or other conduct. Consent must be voluntary, specific, informed, ongoing and capable of being withdrawn at any time. Silence, prior consent, payment, a relationship or signing an NDA is not consent. Each person may decline, stop, leave or seek assistance at any time without contractual penalty. No provision authorizes coercion, restraint, injury, unlawful conduct or conduct involving a person unable to consent. No waiver of bodily integrity, safety rights or liability for harm is created.
+
+**H.4 Recording and media permissions.** No photographing, filming, audio recording, livestreaming or other recording of another participant without their separate, specific prior consent. Consent to creation does not authorize retention, copying, transmission or publication. Each depicted or recorded person must separately authorize each permitted purpose, recipient, retention period and distribution channel in advance. No authorization is inferred from the NDA. Absent affirmative permission, recording and sharing are prohibited, subject to H.6 and applicable law.
+
+Optional permissions (leave unselected unless expressly agreed; identify the person, material and limits in writing):
+- [ ] Capture: [specific material and circumstances]
+- [ ] Private retention: [holder, device or location, expiry date]
+- [ ] Sharing: [specific material, recipients, purpose and channel]
+
+No public posting, third-party sharing, monetization, face recognition, AI training, face or voice cloning, synthetic intimate images, or other repurposing without separate explicit lawful authorization. No authorization under this module permits unlawful processing. Consent may be withdrawn prospectively at any time; stop the affected use and follow H.5, subject to lawful evidence preservation and mandatory law.
+
+**H.5 Storage, deletion and incident response.** Use reasonable safeguards appropriate to sensitive personal material, including restricted access and secure storage. Do not enable shared albums, public links, automatic cloud synchronization or third-party processing unless specifically authorized. Upon withdrawal of permission, expiration of the agreed retention period or reasonable request, cease nonauthorized use and securely delete or return affected material within [7] days, except to the extent lawful retention is necessary under H.6 or mandatory law. Take reasonable steps to remove unauthorized copies under one's control and request removal from recipients and platforms; do not promise deletion of copies outside one's control. Promptly notify the affected person of unauthorized disclosure where safe and lawful, without requiring them to contact the other party before seeking help.
+
+**H.6 Protected disclosures and evidence.** Nothing in this Agreement restricts reporting or discussing abuse, sexual assault, harassment, coercion, exploitation, threats, injury, unlawful conduct or safety concerns; seeking medical care, counseling, legal advice, victim support or help from trusted persons; contacting authorities or platforms; participating in investigations or proceedings; or lawfully collecting, preserving and submitting evidence. Each person may speak about their own experiences, including publicly where lawful. Protect unrelated third-party intimate media and identifying details where reasonably practicable without impairing safety, support, reporting or legal rights. No prior permission, notice, proof, confidentiality undertaking by a support person, or finding of wrongdoing is required for these protected activities. No destruction obligation applies to material lawfully preserved as evidence.
+
+**H.7 Non-retaliation and remedies.** Neither party may threaten exposure, demand money or continued contact, pressure a person to participate, or retaliate for refusing or withdrawing consent, ending a relationship, reporting misconduct or exercising protected rights. No automatic penalty, punitive payment or agreed-damages module applies to protected activities, refusal or withdrawal of consent, or ending contact. Lawful remedies for unauthorized disclosure may be sought under Article 12, but this Agreement does not limit statutory remedies, access to courts, emergency assistance or lawful reporting.
+
+**H.8 Duration and priority.** The confidentiality survival period in Part I applies, without extending any media-retention permission; statutory privacy and image rights remain unaffected. This module overrides conflicting general terms and other modules, subject to mandatory law. No special term may diminish the safeguards in H.3–H.7. If a provision cannot lawfully be enforced, the remaining lawful privacy safeguards continue under Article 17. Local legal review is required; this is not a consent form, liability waiver, or guarantee of enforceability.
+
 ## Part IV — Special terms
 
 [Supplementary terms for specific jurisdictions, industries or projects]
