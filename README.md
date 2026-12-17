@@ -24,6 +24,7 @@ Select one disclosure mode and dispute mechanism, complete all fields, select ap
 | Version | Milestone | Status / Tracking |
 | --- | --- | --- |
 | v0.2 | Universal NDA framework: 20 core articles, modules A–H, bilingual masters | Merged; draft, legal review pending |
+| v0.2.1 | Universal Core Refinement: standalone core, multi-party support and full information lifecycle | [#9](https://github.com/GHOST-AKU/Universal-NDA/issues/9) |
 | v0.3 | Scenario-specific modules I–R and companion forms | [#3](https://github.com/GHOST-AKU/Universal-NDA/issues/3) |
 | v0.4 | Jurisdiction-specific legal adaptations, official references and review records | [#4](https://github.com/GHOST-AKU/Universal-NDA/issues/4) |
 | v0.5 | UNDA Schema: versioned machine-readable configuration and validation | [#5](https://github.com/GHOST-AKU/Universal-NDA/issues/5) |
