@@ -1,5 +1,7 @@
 # Universal NDA
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 **Confidentiality without borders.**
 
 ![Status](https://img.shields.io/badge/status-draft-orange) ![Version](https://img.shields.io/badge/version-0.2.0-blue)
