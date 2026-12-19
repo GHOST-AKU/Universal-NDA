@@ -24,10 +24,19 @@ Select one disclosure mode and dispute mechanism, complete all fields, select ap
 
 ## Roadmap
 
-- [ ] Jurisdiction-specific reviewed addenda
-- [ ] Additional translations and bilingual editions
-- [ ] Local-only browser generator and document export
-- [ ] Clause-level legal references and review history
+| Version | Milestone | Status / Tracking |
+| --- | --- | --- |
+| v0.2 | Universal NDA framework: 20 core articles, modules A–H, bilingual masters | Merged; draft, legal review pending |
+| v0.2.1 | Universal Core Refinement: standalone core, multi-party support and full information lifecycle | [#9](https://github.com/GHOST-AKU/Universal-NDA/issues/9) |
+| v0.3 | Scenario-specific modules I–R and companion forms | [#3](https://github.com/GHOST-AKU/Universal-NDA/issues/3) |
+| v0.4 | Jurisdiction-specific legal adaptations, official references and review records | [#4](https://github.com/GHOST-AKU/Universal-NDA/issues/4) |
+| v0.5 | UNDA Schema: versioned machine-readable configuration and validation | [#5](https://github.com/GHOST-AKU/Universal-NDA/issues/5) |
+| v0.6 | Local-first NDA generator: Markdown, Word, PDF and JSON export | [#6](https://github.com/GHOST-AKU/Universal-NDA/issues/6) |
+| v1.0 | Formal release, qualified legal review, contribution and version governance | [#7](https://github.com/GHOST-AKU/Universal-NDA/issues/7) |
+
+**Ongoing:** additional translations and bilingual editions; clause-level legal references and review history.
+
+Follow the [overall roadmap and progress tracker (#7)](https://github.com/GHOST-AKU/Universal-NDA/issues/7). Version targets are proposals, not release dates or guarantees of legal enforceability.
 
 Contributions from legal professionals and translators are welcome. Do not submit real confidential information. See [disclaimer](DISCLAIMER.md).
 
